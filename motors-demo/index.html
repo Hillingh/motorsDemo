@@ -1,0 +1,38 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>司機按金 / 租金統一管理 - 演示</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar" id="sidebar"></aside>
+      <main class="content">
+        <header class="page-head">
+          <h1 id="pageTitle">主頁</h1>
+          <p id="pageSubtitle">司機按金 / 租金統一管理 - 系統演示圖</p>
+        </header>
+        <section id="pageBody" class="page-body"></section>
+      </main>
+    </div>
+
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="modal-card">
+        <div class="modal-head">
+          <h3 id="modalTitle">新增</h3>
+          <button type="button" id="closeModal" class="ghost">關閉</button>
+        </div>
+        <form id="modalForm" class="form-grid"></form>
+        <div class="modal-foot">
+          <button type="button" id="cancelModal" class="ghost">取消</button>
+          <button type="button" id="submitModal" class="primary">保存</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
